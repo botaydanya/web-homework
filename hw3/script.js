@@ -1,6 +1,6 @@
 window.onload = function () {
     // Карта корпуса МИЭМ
-    const campusCoordinates = ol.proj.fromLonLat([37.4075, 55.8066]);
+    const campusCoordinates = ol.proj.fromLonLat([37.4098, 55.8035]);
 
     const map = new ol.Map({
         target: "map",
@@ -17,11 +17,12 @@ window.onload = function () {
 
     const marker = document.createElement("div");
     marker.classList.add("campus-marker");
+    marker.textContent = "МИЭМ";
     marker.title = "МИЭМ НИУ ВШЭ";
 
     const markerOverlay = new ol.Overlay({
         position: campusCoordinates,
-        positioning: "center-center",
+        positioning: "bottom-center",
         element: marker,
         stopEvent: false
     });

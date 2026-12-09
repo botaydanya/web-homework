@@ -349,12 +349,31 @@ button:active {
 }
 
 .campus-marker {
-    width: 18px;
-    height: 18px;
+    position: relative;
+    width: auto;
+    height: auto;
+    padding: 5px 9px;
+    color: white;
     background-color: #e63946;
-    border: 3px solid white;
-    border-radius: 50%;
+    border: 2px solid white;
+    border-radius: 15px;
     box-shadow: 0 1px 5px rgba(0, 0, 0, 0.45);
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.campus-marker::after {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-top: 9px solid #e63946;
+    border-right: 6px solid transparent;
+    border-left: 6px solid transparent;
+    content: "";
+    transform: translateX(-50%);
 }
 
 /* Виртуальный чат */
