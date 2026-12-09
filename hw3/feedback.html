@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Обратная связь — Я студент ВШЭ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-note {
+            border-left: 4px solid #ffcc00;
+            padding-left: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Обратная связь</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="feedback.html" aria-current="page">Обратная связь</a>
+        </nav>
+    </header>
+    <main>
+        <section class="card feedback-section">
+            <h2>Вопросы и предложения</h2>
+            <p>Вы можете оставить отзыв о сайте или задать вопрос о студенческой жизни, дисциплинах и возможностях ВШЭ.</p>
+            <p class="form-note"><em>Форма демонстрационная: данные не отправляются автору. Не вводите реальные контактные данные.</em></p>
+            <!-- Статическая форма без серверной обработки -->
+            <form action="feedback.html" method="get">
+                <fieldset>
+                    <legend>Информация о посетителе</legend>
+                    <div class="form-row">
+                        <label for="name">Как к вам обращаться (необязательно):</label>
+                        <input id="name" type="text" placeholder="Введите псевдоним">
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Электронная почта:</label>
+                        <input id="email" type="email" placeholder="example@mail.ru">
+                    </div>
+                    <div class="form-row">
+                        <label for="date">Дата посещения сайта:</label>
+                        <input id="date" type="date">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Ваше обращение</legend>
+                    <p>Кто вы?</p>
+                    <label><input type="radio" name="role" value="student" checked> Студент</label>
+                    <label><input type="radio" name="role" value="teacher"> Преподаватель</label>
+                    <label><input type="radio" name="role" value="other"> Другое</label>
+                    <p class="form-row">
+                        <label for="topic">Тема:</label>
+                        <select id="topic" name="topic">
+                            <optgroup label="Обучение">
+                                <option value="subjects">Учебные дисциплины</option>
+                                <option value="university">Университет</option>
+                            </optgroup>
+                            <optgroup label="Другое">
+                                <option value="website">Предложения по сайту</option>
+                                <option value="other">Другой вопрос</option>
+                            </optgroup>
+                        </select>
+                    </p>
+                    <p class="form-row">
+                        <label for="interest">Интересующая дисциплина:</label>
+                        <input id="interest" list="subjects">
+                        <datalist id="subjects">
+                            <option value="Теория вероятностей и математическая статистика">
+                            <option value="Теория случайных процессов">
+                            <option value="Анализ данных и машинное обучение">
+                            <option value="Методы оптимизации">
+                            <option value="Прикладные стохастические модели">
+                        </datalist>
+                    </p>
+                    <p class="form-row">
+                        <label for="message">Сообщение:</label>
+                        <textarea id="message" rows="6" cols="35" required placeholder="Введите сообщение"></textarea>
+                    </p>
+                    <p class="form-row">
+                        <label for="rating">Оценка сайта:</label>
+                        <input id="rating" name="rating" type="range" min="1" max="5" value="3">
+                        <output for="rating">от 1 до 5</output>
+                    </p>
+                    <p><label><input type="checkbox" required> Я понимаю, что это учебная форма.</label></p>
+                </fieldset>
+                <p class="form-buttons" style="margin-top: 24px;">
+                    <button class="primary-button" type="submit">Отправить отзыв</button>
+                    <button class="secondary-button" type="reset">Очистить</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p><small>© 2026. Учебный проект.</small></p>
+        <a href="index.html">Вернуться на главную</a>
+    </footer>
+</body>
+</html>
