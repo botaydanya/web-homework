@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220">
+<title>Области применения прикладной математики</title>
+<rect width="480" height="220" fill="#eff4fa"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="15" fill="#23497a">
+<rect x="10" y="10" width="225" height="95" rx="6" fill="white"/><rect x="245" y="10" width="225" height="95" rx="6" fill="white"/>
+<rect x="10" y="115" width="225" height="95" rx="6" fill="white"/><rect x="245" y="115" width="225" height="95" rx="6" fill="white"/>
+<g fill="none" stroke="#23497a" stroke-width="2.5">
+<path d="M110 30 L95 48 L110 65 M135 30 L150 48 L135 65 M130 30 L115 65"/>
+<path d="M330 65 V30 M330 65 H385 M335 60 L350 45 L362 53 L382 31"/>
+<circle cx="122" cy="153" r="21"/><ellipse cx="122" cy="153" rx="39" ry="10" transform="rotate(-35 122 153)"/>
+<path d="M330 174 V134 M330 174 H385 M340 174 V153 H350 V174 M356 174 V142 H366 V174 M372 174 V129 H382 V174"/>
+</g>
+<text x="122" y="88">IT и искусственный интеллект</text><text x="357" y="88">Финансы</text>
+<text x="122" y="195">Наука и инженерия</text><text x="357" y="195">Анализ данных</text>
+</g></svg>

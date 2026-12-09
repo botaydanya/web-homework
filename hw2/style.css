@@ -1,0 +1,376 @@
+/* Основные настройки страницы */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: #242424;
+    background-color: #f3f5f8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 18px 8%;
+    color: white;
+    background: #14213d;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+#main-title {
+    margin: 0 0 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    padding: 7px 14px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    color: #14213d;
+    background-color: #ffcc00;
+}
+
+nav a[aria-current="page"] {
+    color: #14213d !important;
+    background-color: #ffcc00;
+    font-weight: bold;
+}
+
+main {
+    width: 86%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.card {
+    margin-bottom: 24px;
+    padding: 26px 30px;
+    background-color: white;
+    border: 1px solid #dfe3e8;
+    border-radius: 12px;
+}
+
+section h2,
+aside h2 {
+    margin-top: 0;
+    color: #14213d;
+    font-size: 26px;
+}
+
+section h2::after,
+aside h2::after {
+    display: block;
+    width: 65px;
+    height: 3px;
+    margin-top: 7px;
+    background-color: #ffcc00;
+    content: "";
+}
+
+h3 {
+    color: #274c77;
+}
+
+p::selection,
+li::selection {
+    color: white;
+    background-color: #274c77;
+}
+
+.group-name {
+    padding: 2px 7px;
+    color: #14213d;
+    background-color: #ffe680;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+abbr[title] {
+    color: #274c77;
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+a {
+    color: #145da0;
+}
+
+main a:hover {
+    color: #b45309;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    margin: 18px 0;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: 10px;
+    color: #555;
+    font-weight: bold;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 11px 12px;
+    border: 1px solid #b9c3cf;
+    text-align: left;
+}
+
+thead {
+    color: white;
+    background-color: #274c77;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef4fa;
+}
+
+tbody tr:hover {
+    background-color: #fff3bf;
+}
+
+.opportunity-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.opportunity-list dt {
+    width: 28%;
+    color: #274c77;
+}
+
+.opportunity-list dd {
+    width: calc(72% - 14px);
+    margin: 0;
+}
+
+ul {
+    list-style-type: square;
+}
+
+li::marker {
+    color: #e5a900;
+    font-weight: bold;
+}
+
+.numbered-list {
+    padding-left: 28px;
+}
+
+.applications figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.applications img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #eef2f6;
+    border-radius: 12px;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: #666;
+    font-style: italic;
+}
+
+details {
+    margin: 10px 0;
+    padding: 12px 15px;
+    background-color: #f8fafc;
+    border-left: 4px solid #274c77;
+}
+
+summary {
+    color: #14213d;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details[open] summary {
+    margin-bottom: 8px;
+}
+
+.useful-links {
+    position: relative;
+    border-top: 5px solid #ffcc00;
+}
+
+mark {
+    padding: 2px 5px;
+    background-color: #ffe680;
+}
+
+footer {
+    padding: 22px 8%;
+    color: white;
+    background-color: #14213d;
+    text-align: center;
+}
+
+footer a {
+    color: #ffdc52;
+}
+
+/* Оформление формы */
+.feedback-section {
+    max-width: 800px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+fieldset {
+    margin: 18px 0;
+    padding: 20px;
+    border: 1px solid #b9c3cf;
+    border-radius: 8px;
+}
+
+legend {
+    padding: 0 8px;
+    color: #14213d;
+    font-weight: bold;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[list],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    color: #242424;
+    background-color: white;
+    border: 1px solid #8e9aaa;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #145da0;
+    outline: 3px solid rgba(20, 93, 160, 0.18);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.primary-button {
+    color: white;
+    background-color: #145da0;
+}
+
+.primary-button:hover {
+    background-color: #0e477b;
+}
+
+.secondary-button {
+    color: #242424;
+    background-color: #dfe3e8;
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Адаптация для телефона */
+@media (max-width: 700px) {
+    header {
+        position: static;
+        padding: 16px 5%;
+    }
+
+    #main-title {
+        font-size: 28px;
+    }
+
+    main {
+        width: 92%;
+        margin-top: 18px;
+    }
+
+    .card {
+        padding: 20px 17px;
+    }
+
+    .opportunity-list {
+        display: block;
+    }
+
+    .opportunity-list dt,
+    .opportunity-list dd {
+        width: 100%;
+    }
+
+    .opportunity-list dd {
+        margin-bottom: 13px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Персональная страница студента ВШЭ">
+    <title>Я — студент ВШЭ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Несколько стилей внутри страницы по условию задания */
+        .intro-text {
+            max-width: 760px;
+        }
+
+        footer small {
+            letter-spacing: 0.4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="main-title">Я — студент ВШЭ</h1>
+        <nav>
+            <a href="index.html" aria-current="page">Главная</a>
+            <a href="feedback.html">Обратная связь</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro card">
+            <h2>Обо мне</h2>
+            <p class="intro-text">Я студент <abbr title="Московский институт электроники и математики">МИЭМ</abbr>
+                НИУ ВШЭ, учусь на четвёртом курсе направления
+                <em>«Прикладная математика»</em>.</p>
+            <p>Учебная группа: <span class="group-name">БПМ231</span>.<br>
+                Год поступления: <time datetime="2023">2023</time>.</p>
+        </section>
+
+        <section class="card">
+            <h2>Мои любимые предметы</h2>
+            <p>Особенно мне интересны дисциплины, которые позволяют применять математику на практике.</p>
+            <div class="table-wrapper">
+            <table>
+                <caption>Интересные дисциплины программы</caption>
+                <colgroup>
+                    <col>
+                    <col>
+                    <col>
+                </colgroup>
+                <thead>
+                    <tr><th scope="col">Предмет</th><th scope="col">Курс</th><th scope="col">Чем интересен</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Теория вероятностей и математическая статистика</td><td>2</td><td>Случайные величины и проверка гипотез</td></tr>
+                    <tr><td>Теория случайных процессов</td><td>3</td><td>Моделирование случайных событий во времени</td></tr>
+                    <tr><td>Анализ данных и машинное обучение</td><td>3</td><td>Построение прогнозных моделей</td></tr>
+                    <tr><td>Методы оптимизации</td><td>3</td><td>Поиск наилучших решений</td></tr>
+                    <tr><td>Прикладные стохастические модели</td><td>4</td><td>Моделирование систем с неопределённостью</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><th scope="row">Всего дисциплин</th><td colspan="2"><data value="5">5</data></td></tr>
+                </tfoot>
+            </table>
+            </div>
+            <p><a href="https://www.hse.ru/ba/am/kc">Ключевые дисциплины программы на сайте ВШЭ</a></p>
+        </section>
+
+        <section class="card opportunities">
+            <h2>Какие возможности даёт ВШЭ</h2>
+            <p>Университет — это не только лекции и экзамены, но и возможность развиваться в разных направлениях.</p>
+            <dl class="opportunity-list">
+                <dt><strong>Научные проекты</strong></dt>
+                <dd>Возможность работать над исследовательскими задачами и применять знания на практике.</dd>
+                <dt><strong>Курсы по выбору</strong></dt>
+                <dd>Можно изучать интересующие дисциплины за пределами основной программы.</dd>
+                <dt><strong>Хакатоны и соревнования</strong></dt>
+                <dd>Возможность решать нестандартные задачи и работать в команде.</dd>
+                <dt><strong>Студенческие сообщества</strong></dt>
+                <dd>Общение с единомышленниками и участие в университетских мероприятиях.</dd>
+            </dl>
+        </section>
+
+        <section class="card">
+            <h2>Чему я научился</h2>
+            <article>
+                <h3>Математика и программирование</h3>
+                <ul>
+                    <li>Решать математические задачи.</li>
+                    <li>Программировать на Python.</li>
+                    <li>Анализировать данные и проверять статистические гипотезы.</li>
+                    <li>Работать с информацией и самостоятельно изучать новые темы.</li>
+                </ul>
+            </article>
+
+        </section>
+
+        <section class="card applications">
+            <h2>Где применяют прикладную математику</h2>
+            <p>Математические знания позволяют решать задачи в совершенно разных сферах.</p>
+            <figure>
+                <picture style="display: block; text-align: center;">
+                    <source media="(max-width: 480px)" srcset="applications.svg">
+                    <img src="applications.svg" alt="Четыре области применения математики: IT, финансы, инженерия и анализ данных" width="480">
+                </picture>
+                <figcaption>Примеры применения прикладной математики</figcaption>
+            </figure>
+            <ol class="numbered-list">
+                <li><strong>IT и искусственный интеллект.</strong> Разработка алгоритмов, обучение моделей и обработка информации.</li>
+                <li><strong>Финансы.</strong> Прогнозирование, оценка рисков и оптимизация решений.</li>
+                <li><strong>Наука и инженерия.</strong> Моделирование физических процессов и расчёт характеристик систем.</li>
+                <li><strong>Анализ данных.</strong> Поиск закономерностей и проверка статистических гипотез.</li>
+            </ol>
+        </section>
+        <section class="card tips">
+            <h2>Советы первокурсникам</h2>
+            <details>
+                <summary>Как справляться с учёбой?</summary>
+                <p>Лучше заниматься регулярно и не откладывать все задания до последнего дня.</p>
+            </details>
+            <details>
+                <summary>Что делать, если предмет кажется сложным?</summary>
+                <p>Разбирать задачи постепенно, задавать вопросы преподавателю и обсуждать материал с одногруппниками.</p>
+            </details>
+            <details>
+                <summary>Стоит ли участвовать в студенческих проектах?</summary>
+                <p>Да, это хороший способ попробовать свои силы и познакомиться с новыми людьми.</p>
+            </details>
+        </section>
+
+        <aside class="card useful-links">
+            <h2>Полезные ссылки</h2>
+            <ul>
+                <li><a href="https://www.hse.ru/">Официальный сайт ВШЭ</a></li>
+                <li><a href="https://miem.hse.ru/">Сайт МИЭМ</a></li>
+            </ul>
+            <p style="margin-bottom: 0;"><mark>Главный совет:</mark> не бойтесь пробовать новое.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p><small>© 2026. Учебный проект.</small></p>
+        <a href="feedback.html">Написать мне</a>
+    </footer>
+</body>
+</html>
